@@ -1256,13 +1256,13 @@
 		</statBoosts>
 		<icon>icon_co_ravager_protocol</icon>
 	</mod-append:aug>
-	
+	<!--
 	<mod-append:aug name="CO_RAVAGER_ENERSHIELD">
     	<function name="ENERGY_SHIELD" value="0" useForReqs="true" stackable="false"/>
 		<superShield>
 			<value>36</value>
 			<color r="105" g="10" b="10" a="1"/>
-			<!--<shieldImage>ship/enemy_shields_chaos_b.png</shieldImage>-->
+			<shieldImage>ship/enemy_shields_chaos_b.png</shieldImage>
 		</superShield>
     	<statBoosts>
 			<statBoost name="canTeleport">
@@ -1275,12 +1275,19 @@
 		</statBoosts>
 		<locked/>
 		<icon>icon_co_ravager_shield</icon>
-	</mod-append:aug>
+	</mod-append:aug>-->
 	
 	<mod-append:aug name="CO_RAVAGER_FADING_CLOAK">
 		<function name="FAST_CLOAK" value="3" useForReqs="false" warning="false"/>
 		<icon>icon_co_ravager_auto</icon>
 		<locked/>
+	</mod-append:aug>
+	
+	<mod-append:aug name="CO_RAVAGER_PLATING_HUMPBACK_WEAK">
+		<icon>icon_co_module_humpback_weak</icon>
+	</mod-append:aug>
+	<mod-append:aug name="CO_RAVAGER_PLATING_HUMPBACK">
+		<icon>icon_co_module_humpback</icon>
 	</mod-append:aug>
 	
 <!--||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||-->
@@ -1433,6 +1440,19 @@ This Energy Shield regenerates over time while the shield system is active. Enem
 			<name>icon_co_ravager_lab_targeting</name>
 			<tooltip>TARGET FOCUSING:
 This enemy's Stage II Ravagers are able to mark a priority target for death, killing your crew members one by one.</tooltip>
+		</mod-append:shipIcon>
+		<mod-append:shipIcon>
+			<name>icon_co_module_humpback_weak</name>
+			<tooltip>JAWBREAKER PLATING:
+This enemy's hull plating converts the energy from received damage into a boost for its own weapons, giving it a chance to deal increased damage.
+Maximum effect: 15% chance to deal +1 damage after taking 10 or more damage.</tooltip>
+		</mod-append:shipIcon>
+		<mod-append:shipIcon>
+			<name>icon_co_module_humpback</name>
+			<tooltip>HUMPBACK PLATING:
+This enemy's hull plating converts the energy from received damage into a boost for its own weapons, giving it a chance to deal increased damage.
+Maximum effect: 30% chance to deal +1 damage after taking 12 or more damage.
+Jawbreaker Plating Upgrade.</tooltip>
 		</mod-append:shipIcon>
 	</mod:findLike>
 </mod:findLike>

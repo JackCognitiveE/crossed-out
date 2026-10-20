@@ -356,6 +356,7 @@
 	<health amount="20" />
 	<maxPower amount="99" />
 	<boardingAI>sabotage</boardingAI>
+	<aug name="CO_RAVAGER_PLATING_HUMPBACK" />
 </shipBlueprint>
 
 

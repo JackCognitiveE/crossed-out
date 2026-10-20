@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FTL>
+<event name="ADDON_CO">
+	<hover-text>Crossed Out 
+	Click to see more info.</hover-text>
+<text>FTL: Crossed Out
+Developed by: Jack CognitiveE
+Currently Enabled.
+		
+An addon inspired by the game Crossout, presenting its own take on how the story of one of the threats common to all Survivors in this game's universe might have unfolded.
+This adds a variety of weapons with unique mechanics, 2 new factions, new sectors, and doing away with the *scam-like* item production and upgrade system found in the original game.
+		
+To enable Crossed Out, go to the Multiverse Forums and visit the addon section!.</text>
+</event>
+
+</FTL>
